@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TMU scholar Exam Hub | Past Papers</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar" id="top">
+        <a class="brand" href="#home" aria-label="TMU scholar Exam Hub home">
+            <span class="brand-mark">TSH</span>
+            <span>
+                <strong>TMU SCHOLAR</strong>
+                <small>Exam Hub</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav-links" id="mainNav" aria-label="Main navigation">
+            <a class="active" href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-copy">
+                <div class="eyebrow"><span></span> Student resource library</div>
+                <h1>Find the paper.<br><em>Prepare with confidence.</em></h1>
+                <p>Browse past examination papers from your course and academic year, in one simple place.</p>
+                <div class="hero-actions">
+                    <a href="#courses" class="primary-button">Browse courses <span aria-hidden="true">→</span></a>
+                    <a href="#about" class="text-button">How it works</a>
+                </div>
+                <div class="trust-row" aria-label="Site features">
+                    <span><i>✓</i> No registration</span>
+                    <span><i>✓</i> Free access</span>
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-label="Example examination paper">
+                <div class="visual-grid"></div>
+                <div class="paper-card-visual">
+                    <div class="paper-top">
+                        <span class="mini-brand">TMU</span>
+                        <span class="paper-status">Past Paper</span>
+                    </div>
+                    <div class="paper-heading">
+                        <span>EXAMINATION</span>
+                        <strong>Database Systems</strong>
+                    </div>
+                    <div class="paper-meta">
+                        <div><small>UNIT CODE</small><strong>CIT 201</strong></div>
+                        <div><small>SEMESTER</small><strong>One</strong></div>
+                        <div><small>YEAR</small><strong>2025</strong></div>
+                    </div>
+                    <div class="paper-lines"><span></span><span></span><span></span></div>
+                </div>
+                <div class="floating-badge"><strong>10+</strong><small>Papers</small></div>
+            </div>
+        </section>
+
+
+    <!-- COURSE SELECTION -->
+    <section class="courses-section" id="courses">
+
+        <div class="section-heading">
+            <div>
+                <p class="section-kicker">Choose a programme</p>
+                <h2>Select your course</h2>
+            </div>
+            <p>Start by choosing the programme you are currently pursuing.</p>
+        </div>
+
+        <div class="course-grid">
+
+            <button class="course-card"
+                data-course="Information Technology">
+                <span class="course-icon">IT</span>
+                <span class="course-copy">
+                    <small>Programme</small>
+                    <h3>Information Technology</h3>
+                </span>
+                <span class="course-arrow" aria-hidden="true">→</span>
+            </button>
+
+
+            <button class="course-card"
+                data-course="Computer Science">
+                <span class="course-icon">CS</span>
+                <span class="course-copy">
+                    <small>Programme</small>
+                    <h3>Computer Science</h3>
+                </span>
+                <span class="course-arrow" aria-hidden="true">→</span>
+            </button>
+
+
+            <button class="course-card"
+                data-course="Education(science) with IT">
+                <span class="course-icon">AGED</span>
+                <span class="course-copy">
+                    <small>Programme</small>
+                    <h3>Education(science) with IT</h3>
+                </span>
+                <span class="course-arrow" aria-hidden="true">→</span>
+            </button>
+
+
+            <button class="course-card"
+                data-course="Agribusiness management with IT">
+                <span class="course-icon">AGB</span>
+                <span class="course-copy">
+                    <small>Programme</small>
+                    <h3>Agribusiness management with IT</h3>
+                </span>
+                <span class="course-arrow" aria-hidden="true">→</span>
+            </button>
+
+
+            <button class="course-card"
+                data-course="Education(special needs) with IT">
+                <span class="course-icon">EDS</span>
+                <span class="course-copy">
+                    <small>Programme</small>
+                    <h3>Education(special needs) with IT</h3>
+                </span>
+                <span class="course-arrow" aria-hidden="true">→</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- YEAR SELECTION -->
+    <section class="year-section" id="yearSection" hidden>
+
+        <button class="back-button" id="backToCourses">
+            ← Back to Courses
+        </button>
+
+        <h2 id="selectedCourseTitle"></h2>
+
+        <p>Select your current year of study.</p>
+
+        <div class="year-grid" id="yearContainer">
+
+            <!-- JavaScript displays the four years here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- EXAMINATION PAPERS -->
+    <section class="papers-section" id="papersSection" hidden>
+
+        <button class="back-button" id="backToYears">
+            ← Back to Years
+        </button>
+
+        <h2 id="selectedYearTitle"></h2>
+
+        <p>Search or scroll to find your examination paper.</p>
+
+
+        <!-- SEARCH -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search unit code or paper name..."
+            >
+
+        </div>
+
+
+        <!-- SEMESTER FILTER -->
+        <div class="filters">
+
+            <select id="semesterFilter">
+
+                <option value="all">All Semesters</option>
+
+                <option value="Semester One">
+                    Semester One
+                </option>
+
+                <option value="Semester Two">
+                    Semester Two
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- PAPER RESULTS -->
+        <p class="results-count" id="resultsCount"></p>
+
+        <div class="papers-grid" id="papersContainer">
+
+        </div>
+
+        <p class="no-results" id="noResults" hidden>
+            No examination papers found.
+            Try another search.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+        <div class="about-content">
+            <p class="section-kicker">About the hub</p>
+            <h2>Academic resources,<br>made easier to find.</h2>
+            <p>TMU Exam Hub is an independent student resource created to help learners access past examination papers quickly and prepare with confidence.</p>
+            <div class="disclaimer">
+                <strong>Independent resource</strong>
+                <span>This is not an official Tom Mboya University website.</span>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <div class="footer-brand">
+            <span class="brand-mark">TSH</span>
+            <div><strong>TMU SCHOLAR Exam Hub</strong><small>Past papers library</small></div>
+        </div>
+        <p>&copy; 2026 TMU SCHOLAR Exam Hub. All rights reserved.</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
